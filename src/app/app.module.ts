@@ -15,11 +15,9 @@ import { FooterComponent } from './components/footer/footer.component';
 
 import { FireService } from './services/firebase.service';
 import { WebService } from './services/web.service';
+import { AnalyticsService } from './services/analytics.service';
 
 import { environment } from '../environments/environment';
-
-
-
 
 enableProdMode();
 
@@ -39,7 +37,7 @@ enableProdMode();
     SharedModule,
     AppRoutingModule,
   ],
-  providers: [FireService, WebService],
+  providers: [FireService, WebService, AnalyticsService],
   bootstrap: [AppComponent]
 })
 export class AppModule { }

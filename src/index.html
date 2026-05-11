@@ -15,6 +15,14 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.100.2/js/materialize.min.js"></script>
   <script src="https://cdn.rawgit.com/google/code-prettify/master/loader/run_prettify.js?autorun=false"></script>
   <script src="/assets/app.js"></script>
+  <!-- RudderStack Analytics -->
+  <script>
+    rudderanalytics=window.rudderanalytics=[];
+    var methods=["load","page","track","identify","alias","group","ready","reset","getAnonymousId","setAnonymousId"];
+    for(var i=0;i<methods.length;i++){var method=methods[i];rudderanalytics[method]=function(d){return function(){rudderanalytics.push([d].concat(Array.prototype.slice.call(arguments)))}}(method)}
+    rudderanalytics.load("30EROC3hfMxiaRizj0WzzOQf7g5","https://hosted.rudderlabs.com");
+  </script>
+  <script src="https://cdn.rudderlabs.com/v1.1/rudder-analytics.min.js"></script>
 </head>
 <body class="grey lighten-5">
   <app-root>
